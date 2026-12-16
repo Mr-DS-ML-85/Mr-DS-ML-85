@@ -103,7 +103,6 @@ Preprints & software papers — all open, all reproducible ([ORCID profile](http
 
 ## 🏆 GitHub Trophies
 
-<sub>free mirror — `github-profile-trophy.vercel.app` now answers HTTP 402</sub>
 
 ![](https://github-trophies.vercel.app/?username=Mr-DS-ML-85&theme=tokyonight&column=7&margin-w=8&margin-h=8&no-frame=true)
 
