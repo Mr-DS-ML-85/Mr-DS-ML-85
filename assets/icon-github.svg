@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="30" viewBox="0 0 192 30" role="img" aria-label="github.com/Mr-DS-ML-85">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#12203a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="190.5" height="28.5" rx="8" fill="url(#g)" stroke="#243244"/>
+  <rect x="0.75" y="0.75" width="190.5" height="28.5" rx="8" fill="none" stroke="#e2e8f0" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.18;0.75;0.18" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="13" y="20" font-family="ui-monospace, JetBrains Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#e2e8f0">GH</text>
+  <text x="35" y="20" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#cbd5e1">github.com/Mr-DS-ML-85</text>
+</svg>

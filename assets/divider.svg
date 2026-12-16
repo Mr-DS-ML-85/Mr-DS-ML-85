@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect y="3" width="1200" height="2" fill="url(#d)"/>
+</svg>

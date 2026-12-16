@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="30" viewBox="0 0 120 30" role="img" aria-label="discord.gg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#12203a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="118.5" height="28.5" rx="8" fill="url(#g)" stroke="#243244"/>
+  <rect x="0.75" y="0.75" width="118.5" height="28.5" rx="8" fill="none" stroke="#818cf8" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.18;0.75;0.18" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="13" y="20" font-family="ui-monospace, JetBrains Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#818cf8">DC</text>
+  <text x="35" y="20" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#cbd5e1">discord.gg</text>
+</svg>
