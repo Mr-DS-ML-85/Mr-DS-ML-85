@@ -47,7 +47,7 @@ Every claim below is a measured number, not a target — full index in **[Awesom
 | **[Imify](https://github.com/Mr-DS-ML-85/Imify)** | Self-hosted reverse image search — your own index, your own engines, your own calibrated verifier. |
 | **[ProMapkin](https://github.com/Mr-DS-ML-85/ProMapkin)** | Code intelligence engine — 13 evidence kinds, impact analysis, risk register, MCP server. |
 | **[Matbox](https://github.com/Mr-DS-ML-85/Matbox)** | Clean-room MATLAB replica in Rust — **437 tests**, LAPACK-free linear algebra, LSP server. |
-| **[openCUDA](https://github.com/Mr-DS-ML-85/opencuda)** | Clean-room CUDA stack — own compiler, container, runtime, BLAS. **~6% coverage, and it says so.** |
+| **[OpenCUDA](https://github.com/Mr-DS-ML-85/opencuda)** | Clean-room CUDA stack — own compiler, container, runtime, BLAS. **~6% coverage, and it says so.** |
 | **[linux.js](https://github.com/Mr-DS-ML-85/linux.js)** | The real Linux kernel in the browser via LKL → WASM — **~0.6 s boot, real procfs.** |
 | **[LWRT](https://github.com/Mr-DS-ML-85/LWRT)** | OpenWrt's userspace reimagined as **one ~0.6 MB static Rust binary**. |
 
